@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms oraclea_reentrancy_blocked
+#print axioms oraclea_underpaid_rejected
+#print axioms oraclea_zero_owner_rejected
+#print axioms oraclea_mint_preserves_cap
+#print axioms oraclea_mint_conserves_supply_diff
+end LeanVerify
